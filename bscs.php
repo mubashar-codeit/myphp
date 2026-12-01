@@ -1,0 +1,2 @@
+<?php
+// bscs.php - placeholder
